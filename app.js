@@ -148,6 +148,21 @@
       links: [{ label: "병무청 누리집", url: "https://www.mma.go.kr" }],
     },
     {
+      id: "scard-photo-change",
+      title: "S-CARD(학생증) 사진 변경",
+      shortTitle: "S-CARD 사진변경",
+      category: "optional",
+      start: "2027-01-18",
+      end: "2027-01-22",
+      timeNote: "사진 변경 희망자 신청",
+      source: "추가 일정 (S-CARD)",
+      details: [
+        "S-CARD(서울대학교 학생증)에 인쇄될 증명사진 변경 기간입니다.",
+        "입학 원서 제출 사진이 아닌 다른 사진으로 발급받으려면 기간 내 마이스누(mySNU) 안내에 따라 변경하세요.",
+      ],
+      links: [{ label: "마이스누 포털", url: "https://my.snu.ac.kr" }],
+    },
+    {
       id: "exam-sci-apply",
       title: "신입생 특별시험 [물리 · 화학] 접수 (고급강좌 희망자)",
       shortTitle: "물리·화학 특별시험 접수",
@@ -198,6 +213,24 @@
         "장소: 서울대학교 71동 체육관 및 관악캠퍼스 일대(학교생활 안내·도시락·멘토와의 시간·야외 팀워크·선포식).",
       ],
       links: [{ label: "학생지원과 공지", url: "http://student.snu.ac.kr" }],
+    },
+    {
+      id: "scard-issue",
+      title: "S-CARD(학생증) 발급 신청",
+      shortTitle: "S-CARD 발급신청",
+      category: "required",
+      start: "2027-02-02",
+      end: "2027-02-12",
+      timeNote: "신입생 학생증 발급 신청 기간",
+      source: "추가 일정 (S-CARD)",
+      details: [
+        "서울대학교 신입생 학생증(S-CARD) 발급 신청 기간입니다.",
+        "마이스누(mySNU) 및 관련 안내에 따라 기간 내 신청을 완료하세요(도서관 출입·교내 시설 이용 등에 필요).",
+      ],
+      links: [
+        { label: "마이스누 포털", url: "https://my.snu.ac.kr" },
+        { label: "학생지원과 공지", url: "http://student.snu.ac.kr" },
+      ],
     },
     {
       id: "tuition-notice",
